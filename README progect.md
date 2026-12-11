@@ -7,8 +7,8 @@ University Mini Project
 - Ahmed Geudoura
 - Mohamed Laid Ben Amor
 
-University: ______________________
-Professor: _______________________
+University:Chahid Hamma Lakhdar University of El Oued
+Professor: kholladi-nedjouahouda
 Academic year: 2026/2027
 
 ## Project Description
